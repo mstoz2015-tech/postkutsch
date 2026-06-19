@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@theme inline {
+  --font-sans: "Cormorant Garamond", Georgia, serif;
+  --font-mono: "Inter", system-ui, sans-serif;
+}
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-sans); background: #0a0a0a; color: #e5e5e5; }
